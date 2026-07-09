@@ -20,6 +20,7 @@
             padding: 16px;
             background: radial-gradient(circle at 30% 20%, #141a2e 0%, #080a14 100%);
             overflow: hidden;
+            transition: background 0.6s ease;
         }
         .rain {
             position: fixed;
@@ -70,6 +71,7 @@
             max-width: 360px;
             width: 90%;
             text-align: center;
+            transition: border 0.4s, background 0.4s;
         }
         .login-box h1 {
             font-size: 2.6rem;
@@ -77,12 +79,14 @@
             color: #eef3ff;
             letter-spacing: 2px;
             margin-bottom: 0.2rem;
+            transition: color 0.4s;
         }
         .login-box .sub {
             font-size: 0.7rem;
             color: rgba(180, 200, 255, 0.12);
             letter-spacing: 5px;
             margin-bottom: 2rem;
+            transition: color 0.4s;
         }
         .login-box input {
             width: 100%;
@@ -140,7 +144,7 @@
             box-shadow: 0 40px 80px -16px rgba(0, 0, 0, 0.9);
             opacity: 0;
             transform: translateY(16px);
-            transition: opacity 0.7s ease, transform 0.7s ease;
+            transition: opacity 0.7s ease, transform 0.7s ease, background 0.6s, border 0.6s, box-shadow 0.6s;
             transition-delay: 0.1s;
         }
         .app.visible {
@@ -155,29 +159,34 @@
             padding-bottom: 0.8rem;
             border-bottom: 1px solid rgba(255, 255, 255, 0.015);
             flex-wrap: wrap;
+            transition: border 0.4s;
         }
         .top .brand {
             font-size: 1.7rem;
             font-weight: 300;
             color: #eef3ff;
             letter-spacing: 2px;
+            transition: color 0.4s;
         }
         .top .brand span {
             color: rgba(180, 200, 255, 0.08);
             font-size: 0.8rem;
             letter-spacing: 4px;
             margin-left: 0.4rem;
+            transition: color 0.4s;
         }
         .top .time {
             font-size: 0.75rem;
             color: rgba(180, 200, 255, 0.1);
             letter-spacing: 1px;
+            transition: color 0.4s;
         }
         .top .time strong {
             font-weight: 300;
             color: #eef3ff;
             font-size: 1.1rem;
             letter-spacing: 2px;
+            transition: color 0.4s;
         }
         .tabs {
             display: flex;
@@ -229,7 +238,7 @@
             line-height: 1.7;
             resize: vertical;
             outline: none;
-            transition: 0.2s;
+            transition: 0.2s, border 0.4s, background 0.4s;
             backdrop-filter: blur(4px);
             font-weight: 300;
         }
@@ -278,6 +287,7 @@
             padding: 0.6rem 0.1rem;
             text-align: center;
             border: 1px solid rgba(255, 255, 255, 0.01);
+            transition: background 0.4s, border 0.4s;
         }
         .stat-number {
             font-size: 1.2rem;
@@ -285,6 +295,7 @@
             color: #eef3ff;
             line-height: 1.2;
             letter-spacing: -0.2px;
+            transition: color 0.4s;
         }
         .stat-label {
             font-size: 0.4rem;
@@ -292,6 +303,7 @@
             letter-spacing: 0.8px;
             color: rgba(180, 200, 255, 0.08);
             margin-top: 2px;
+            transition: color 0.4s;
         }
         .result-box {
             margin-top: 0.8rem;
@@ -305,6 +317,7 @@
             color: rgba(200, 215, 255, 0.2);
             line-height: 1.6;
             word-break: break-all;
+            transition: background 0.4s, border 0.4s, color 0.4s;
         }
         .result-box .warn { color: rgba(255, 180, 100, 0.3); }
         .result-box .bad { color: rgba(255, 100, 100, 0.3); }
@@ -331,6 +344,7 @@
             letter-spacing: 2px;
             border-top: 1px solid rgba(255, 255, 255, 0.008);
             padding-top: 0.6rem;
+            transition: color 0.4s, border 0.4s;
         }
         .footer span { color: rgba(180, 200, 255, 0.04); }
         @media (max-width: 600px) {
@@ -354,8 +368,8 @@
     <div class="login-box">
         <h1>SSXM</h1>
         <div class="sub">production · by domician</div>
-        <input type="text" id="loginUser" placeholder="логин" value="ssxm" />
-        <input type="password" id="loginPass" placeholder="пароль" value="dom" />
+        <input type="text" id="loginUser" placeholder="логин" />
+        <input type="password" id="loginPass" placeholder="пароль" />
         <div class="err" id="loginErr"></div>
         <button id="loginBtn">вход</button>
     </div>
@@ -425,14 +439,14 @@
 
     <!-- НАСТРОЙКИ -->
     <div class="panel" id="panel-settings">
-        <div style="font-size:0.7rem;color:rgba(180,200,255,0.1);letter-spacing:1px;margin-bottom:0.6rem;">Цветовая тема</div>
+        <div style="font-size:0.7rem;color:rgba(180,200,255,0.1);letter-spacing:1px;margin-bottom:0.6rem;transition:color 0.4s;">Цветовая тема</div>
         <div class="theme-row">
             <div class="theme-dot" style="background:#2a3a6e;" data-theme="blue"></div>
             <div class="theme-dot" style="background:#6e2a2a;" data-theme="red"></div>
             <div class="theme-dot" style="background:#6e5a2a;" data-theme="gold"></div>
             <div class="theme-dot" style="background:#1a5a3a;" data-theme="green"></div>
         </div>
-        <div style="margin-top:1.2rem;font-size:0.6rem;color:rgba(180,200,255,0.04);letter-spacing:1px;">
+        <div style="margin-top:1.2rem;font-size:0.6rem;color:rgba(180,200,255,0.04);letter-spacing:1px;transition:color 0.4s;">
             Смена логина / пароля — доступно только администратору
         </div>
     </div>
@@ -554,7 +568,6 @@
         const readTime = wordCount > 0 ? Math.ceil(wordCount / 200) : 0;
         cReadTime.textContent = readTime + 'м ' + (readTime > 0 ? '0с' : '0с');
 
-        // Сложность (примитивная: отношение уникальных к общим)
         const complexity = wordCount > 0 ? Math.round((Object.keys(freq).length / wordCount) * 100) : 0;
         cComplexity.textContent = complexity + '%';
     }
@@ -616,21 +629,93 @@
             document.getElementById('searchResult').textContent = 'Введите текст для поиска.';
             return;
         }
-        document.getElementById('searchResult').textContent = `🔍 Поиск в Telegram по запросу: «${text}» (функция имитации, требует интеграции с Telegram API)`;
+        document.getElementById('searchResult').textContent = `🔍 Поиск в Telegram по запросу: «${text}» (требуется интеграция с Telegram API)`;
     });
 
-    // === ЦВЕТОВЫЕ ТЕМЫ ===
+    // === ЦВЕТОВЫЕ ТЕМЫ (меняют всё) ===
     document.querySelectorAll('.theme-dot').forEach(dot => {
         dot.addEventListener('click', () => {
             const theme = dot.dataset.theme;
-            const colors = {
-                blue: ['#2a3a6e', '#141a2e'],
-                red: ['#6e2a2a', '#2e1414'],
-                gold: ['#6e5a2a', '#2e2414'],
-                green: ['#1a5a3a', '#0e241a']
+            const themes = {
+                blue: {
+                    bg: 'radial-gradient(circle at 30% 20%, #1a2a5e 0%, #0a0e1e 100%)',
+                    card: 'rgba(10, 14, 26, 0.75)',
+                    border: 'rgba(60, 100, 200, 0.08)',
+                    accent: 'rgba(60, 100, 200, 0.12)',
+                    text: '#c8d8ff',
+                    muted: 'rgba(100, 150, 255, 0.12)',
+                    statBg: 'rgba(20, 40, 80, 0.2)'
+                },
+                red: {
+                    bg: 'radial-gradient(circle at 30% 20%, #5e1a1a 0%, #1e0a0a 100%)',
+                    card: 'rgba(26, 10, 10, 0.75)',
+                    border: 'rgba(200, 60, 60, 0.08)',
+                    accent: 'rgba(200, 60, 60, 0.12)',
+                    text: '#ffc8c8',
+                    muted: 'rgba(255, 100, 100, 0.12)',
+                    statBg: 'rgba(80, 20, 20, 0.2)'
+                },
+                gold: {
+                    bg: 'radial-gradient(circle at 30% 20%, #5e4a1a 0%, #1e140a 100%)',
+                    card: 'rgba(26, 20, 10, 0.75)',
+                    border: 'rgba(200, 180, 60, 0.08)',
+                    accent: 'rgba(200, 180, 60, 0.12)',
+                    text: '#ffedc8',
+                    muted: 'rgba(255, 200, 100, 0.12)',
+                    statBg: 'rgba(80, 60, 20, 0.2)'
+                },
+                green: {
+                    bg: 'radial-gradient(circle at 30% 20%, #1a4a2a 0%, #0a1a0e 100%)',
+                    card: 'rgba(10, 26, 14, 0.75)',
+                    border: 'rgba(60, 200, 100, 0.08)',
+                    accent: 'rgba(60, 200, 100, 0.12)',
+                    text: '#c8ffd8',
+                    muted: 'rgba(100, 255, 150, 0.12)',
+                    statBg: 'rgba(20, 80, 40, 0.2)'
+                }
             };
-            const [main, bg] = colors[theme] || colors.blue;
-            document.body.style.background = `radial-gradient(circle at 30% 20%, ${main} 0%, ${bg} 100%)`;
+            const t = themes[theme] || themes.blue;
+            document.body.style.background = t.bg;
+            document.querySelector('.app').style.background = t.card;
+            document.querySelector('.app').style.borderColor = t.border;
+            document.querySelector('.top .brand').style.color = t.text;
+            document.querySelector('.top .time strong').style.color = t.text;
+            document.querySelector('.top .time').style.color = t.muted;
+            document.querySelectorAll('.stat-number').forEach(el => el.style.color = t.text);
+            document.querySelectorAll('.stat-label').forEach(el => el.style.color = t.muted);
+            document.querySelectorAll('.stat-item').forEach(el => {
+                el.style.background = t.statBg;
+                el.style.borderColor = t.border;
+            });
+            document.querySelectorAll('.tab').forEach(el => {
+                el.style.color = t.muted;
+                el.style.borderColor = 'rgba(255,255,255,0.02)';
+            });
+            document.querySelectorAll('.tab.active').forEach(el => {
+                el.style.color = t.text;
+                el.style.borderColor = t.accent;
+                el.style.background = t.accent;
+            });
+            document.querySelectorAll('textarea, .cmp-area').forEach(el => {
+                el.style.borderColor = t.border;
+                el.style.background = 'rgba(0,0,0,0.2)';
+                el.style.color = t.text;
+            });
+            document.querySelectorAll('.btn').forEach(el => {
+                el.style.borderColor = t.border;
+                el.style.color = t.muted;
+            });
+            document.querySelectorAll('.result-box').forEach(el => {
+                el.style.borderColor = t.border;
+                el.style.background = 'rgba(0,0,0,0.1)';
+                el.style.color = t.muted;
+            });
+            document.querySelector('.footer').style.color = t.muted;
+            document.querySelector('.footer').style.borderColor = t.border;
+            document.querySelector('.top').style.borderColor = t.border;
+            document.querySelector('.login-box').style.borderColor = t.border;
+            document.querySelector('.login-box h1').style.color = t.text;
+            document.querySelector('.login-box .sub').style.color = t.muted;
         });
     });
 
